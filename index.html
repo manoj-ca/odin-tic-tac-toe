@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script src="tictactoe.js" defer></script>
+  <title>Odin Tic Tac Toe</title>
+</head>
+
+<body>
+  <div class="header">
+    <h1 class="title">Tic Tac Toe</h1>
+    <div class="play">
+      <div class="empty"></div>
+      <button class="black newplayers">NEW PLAYERS</button>
+      <button class="black newgame">NEW GAME</button>
+      <div class="empty"></div>
+    </div>
+    <dialog class="add">
+      <button class="close" autofocus>
+        <img class="x" src="./images/close-thick.svg" width="48px" />
+      </button>
+      <form action="example.com/path" method="post">
+        <div class="form">
+          <div class="input">
+            <label class="label" for="player1"><span>PLAYER 1</span></label>
+            <input class="text" type="text" id="player1" name="player1" required />
+          </div>
+          <div class="input">
+            <label class="label" for="player2"><span>PLAYER 2</span></label>
+            <input class="text" type="text" id="player2" name="player2" required />
+          </div>
+        </div>
+        <button class="black submit" type="submit">SAVE</button>
+      </form>
+    </dialog>
+  </div>
+  <div class="main">
+    <div class="one">
+      <div class="name">Player 1 (X)</div>
+      <div class="msg">Message</div>
+      <div class="wins">Wins: 0</div>
+    </div>
+    <div class="game">
+      <button class="box1 font" data-row="0" data-col="0"></button>
+      <button class="box2 font" data-row="0" data-col="1"></button>
+      <button class="box3 font" data-row="0" data-col="2"></button>
+      <button class="box4 font" data-row="1" data-col="0"></button>
+      <button class="box5 font" data-row="1" data-col="1"></button>
+      <button class="box6 font" data-row="1" data-col="2"></button>
+      <button class="box7 font" data-row="2" data-col="0"></button>
+      <button class="box8 font" data-row="2" data-col="1"></button>
+      <button class="box9 font" data-row="2" data-col="2"></button>
+    </div>
+    <div class="two">
+      <div class="name">Player 2 (O)</div>
+      <div class="msg">Message</div>
+      <div class="wins">Wins: 0</div>
+    </div>
+  </div>
+  <div class="footer"></div>
+</body>
+
+</html>
